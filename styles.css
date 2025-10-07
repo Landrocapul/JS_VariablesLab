@@ -1,17 +1,127 @@
 /* General Styles */
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #c9d6ff, #e2aaff); /* Soft gradient for background */
+    color: #343a40; /* Dark text for readability */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
 }
 
+/* Container with liquid effect */
+.container {
+    max-width: 800px;
+    width: 100%;
+    padding: 20px;
+    position: relative;
+    background: rgba(255, 255, 255, 0.8); /* White background with opacity */
+    backdrop-filter: blur(10px); /* iOS liquid blur effect */
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+    transition: all 0.3s ease;
+}
+
+/* Card Design */
 .info {
-    background-color: #fff;
-    border-radius: 8px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: none;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.info:hover {
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15); /* Adding depth on hover */
+}
+
+.card-body {
+    padding: 40px;
+    background: linear-gradient(135deg, #f8f9fa, #ffffff); /* Soft gradient for card background */
 }
 
 .label {
     font-weight: bold;
+    color: #007bff;
+    font-size: 1.2rem; /* Slightly larger label font */
 }
 
 .data {
-    margin-bottom: 10px;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #495057;
+}
+
+/* Card Footer */
+.card-footer {
+    background-color: #f1f3f5;
+    padding: 20px;
+    border-top: 2px solid #e9ecef;
+}
+
+.card-footer button {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.card-footer button:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    transform: translateY(-2px); /* Subtle lift effect */
+}
+
+.card-footer button:focus {
+    outline: none;
+    box-shadow: 0 0 0 0.25rem rgba(38, 143, 255, 0.5); /* Focus style */
+}
+
+/* Additional Info Section */
+.additional-info {
+    font-size: 1rem;
+    margin-top: 15px;
+    color: #6c757d;
+    background-color: #f8f9fa;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .card-body {
+        padding: 20px;
+    }
+
+    .label {
+        font-size: 1.1rem;
+    }
+
+    .data {
+        font-size: 1rem;
+    }
+
+    .card-footer button {
+        font-size: 1rem;
+        width: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .info {
+        border-radius: 12px;
+    }
 }
